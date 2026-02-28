@@ -1,0 +1,5 @@
+{
+  "name": "KiCad Web",
+  "description": "A professional-grade schematic and PCB layout tool with autorouting and DRC.",
+  "requestFramePermissions": []
+}
